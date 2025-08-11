@@ -1,0 +1,12 @@
+<div class="headerpane bg-[--foreground-base] box-border fixed">
+    <h1>
+        <span class="record-cell">
+            <span class="module-title">{{str 'LBL_MAINTENANCE_MODE_HEADER' 'Administration'}}</span>
+        </span>
+        <div class="btn-toolbar pull-right dropdown">
+            {{#each meta.buttons}}
+                {{field ../this}}
+            {{/each}}
+        </div>
+    </h1>
+</div>
